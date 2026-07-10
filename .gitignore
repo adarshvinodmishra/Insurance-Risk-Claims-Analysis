@@ -1,0 +1,18 @@
+# Data
+*.pdf
+.ipynb_checkpoints/
+
+# Power BI temp files
+*.pbix.bak
+~$*.pbix
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
